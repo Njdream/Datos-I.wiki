@@ -3,8 +3,9 @@
 * Model view controller es uno de los màs comunes, este divide entre el View, controller y model
 siendo esto las tres capas.
 1. EL controller envía comandos al modelo para actualizar el estado actual del modelo pero también puede mandar comandos al view para actualizar la información que esta viendo el user, se puede decir que tiene la mayor parte de flujo y parte de código importante. Se le puede decir que es el intermediario 
-1.Modelo suele ser la capa donde están la base de datos o persistencia de datos 
+1. Modelo suele ser la capa donde están la base de datos o persistencia de datos 
 1. Y la ultima capa es el view que utiliza el usuario para visualizar la información
+Se investigo sobre [Arrays,Matrices y lista](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Estructuas-de-datos-lineales)
 
 
 
