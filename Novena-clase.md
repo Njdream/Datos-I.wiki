@@ -1,0 +1,10 @@
+* Hicimos la tarea moral sobre el patrón de arquitectura de software y el MVC(Model view controller)
+* Vimos patrones de arquitectura, esto es mucho antes que cualquier cosa en el planeamiento del software, son todas las tecnologías  que se utilizan para el proyecto y como se utilizan en este, también pueden ser librerías grandes para ciertas acciones que se necesiten en el proyecto, para entenderlo mejor son las herramientas que se van a utilizar para el proyecto. Probarlas si hay nuevas actualizaciones y agregarlas al proyecto
+* Model view controller es uno de los màs comunes, este divide entre el View, controller y model
+siendo esto las tres capas.
+1. EL controller envía comandos al modelo para actualizar el estado actual del modelo pero también puede mandar comandos al view para actualizar la información que esta viendo el user, se puede decir que tiene la mayor parte de flujo y parte de código importante. Se le puede decir que es el intermediario 
+1.Modelo suele ser la capa donde están la base de datos o persistencia de datos 
+1. Y la ultima capa es el view que utiliza el usuario para visualizar la información
+
+
+
