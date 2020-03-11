@@ -10,5 +10,25 @@ Se investigo sobre [Arrays,Matrices y lista](https://github.com/Njdream/Algoritm
 1. Matrices es un array multidimensional
 1. Son una colección de elementos donde se pueden añadir o eliminar los elementos y cada uno de ellos tienen una referencia o apoint para saber cual es el siguente a este. Esta referencia se puede cambiar para cambiar el orden de los elementos. 
 
+ADT are mathematical abstractions
+Tipos de datos
+1. Integer
+1. reals
+1. Booleans
+
+ADTs
+1. List 
+1. Queues
+1. Sets
+1. Graphs
+los ADTs tienen operaciones asociadas como:
+1. ADD
+1. Remove
+1. Contains
+
+
+
+
+
 
 
