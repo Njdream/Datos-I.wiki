@@ -8,7 +8,7 @@ siendo esto las tres capas.
 Se investigo sobre [Arrays,Matrices y lista](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Estructuras-de-datos-lineales)
 1. Array es una colección finita y bien definida de elementos de x tipo. Cada elemento esta contiguo una al otro en memoria
 1. Matrices es un array multidimensional
-1. Son una colección de elementos donde se pueden añadir o eliminar los elementos y cada uno de ellos tienen una referencia o apoint para saber cual es el siguente a este. Esta referencia se puede cambiar para cambiar el orden de los elementos. 
+1. Listas: Son una colección de elementos donde se pueden añadir o eliminar los elementos y cada uno de ellos tienen una referencia o apoint para saber cual es el siguente a este. Esta referencia se puede cambiar para cambiar el orden de los elementos. 
 
 ADT are mathematical abstractions
 Tipos de datos
