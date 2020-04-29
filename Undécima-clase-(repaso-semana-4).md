@@ -1,0 +1,2 @@
+* Retomamos el curso desde semana 4 viendo el tema de OBJECT ORIENTED PROGRAMMING.
+viendo los conceptos del paradigma orientaciona objetos y viendo los otros paradigmas solo mencionandolos haciendo una actividad de sopa de letras
